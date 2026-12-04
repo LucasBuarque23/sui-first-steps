@@ -1,0 +1,40 @@
+{
+  "label": "GO",
+  "call": "Opção B: cobrar as 10 lojas que não pagam, ter um dono único da implantação em 72 h e medir toda semana. Testes do plano do memo só abrem com runway declarado de 6 meses ou mais.",
+  "recommended": "B",
+  "why": [
+    {"point": "Só 2 de 20 empresas pagam; o primeiro teste é cobrar R$ 99,90 sem desconto.", "seat": "Hormozi", "framework": "Value Equation"},
+    {"point": "Implantação de 24 dias consome as horas do fundador; precisa de dono único.", "seat": "Martell", "framework": "Replacement Ladder"},
+    {"point": "Portas de duas mãos com data de corte abrem; Wallet obrigatória e Pro sem prova ficam fechadas.", "seat": "Bezos", "framework": "One-way and two-way doors"}
+  ],
+  "minority": {"seat": "Graham", "quote": "Cobrar é o teste: ligue para as lojas esta semana, anote o motivo de cada não, e não abra nada novo até saber se alguém quer pagar.", "would_have_to_be_true": "Que o piloto do Gustavo consuma horas do time antes de haver 6 pagantes e atrapalhe a cobrança."},
+  "next_steps": [
+    {"when": "Esta semana", "action": "Ligar para as 10 lojas que usam e não pagam e pedir R$ 99,90 com data."},
+    {"when": "Até 11/12", "action": "Lucas informa runway em meses, receita de novembro, custo do kit e nomeia o dono da implantação."},
+    {"when": "31/01", "action": "Revisão: implantação em 3 dias, 6 pagantes, fila zerada; decidir Gustavo."}
+  ],
+  "kill_criteria": "Menos de 5 das 12 lojas pagando R$ 99,90 sem desconto em 31/01: parar os testes e reabrir a oferta.",
+  "conditions": [
+    "Runway em meses informado até 11/12; abaixo de 4 meses nenhum teste, de 4 a 6 só o Gustavo com kit dele",
+    "Dono único da implantação nomeado até 11/12",
+    "31/01: implantação em 3 dias, 6 pagantes, queued zerada",
+    "31/03: 12 pagantes e retorno acima de 35%",
+    "Gustavo só após 6 pagantes e 3 implantações próprias seguidas em 72 h"
+  ],
+  "fights": [
+    {"crux": "Gustavo (SP) como revendedor, agora ou depois?", "story": "Naval e Gary V queriam abrir pequeno cedo; Graham e Sara queriam fora ou só após 6 pagantes. Resolveu com 1 loja a partir de 04/01 amarrada a 6 pagantes e 3 implantações em 72 h."},
+    {"crux": "Plano completo do memo ou foco?", "story": "Os 9 votaram contra A em Round 1; a versão A-lite foi forçada em Round 2 e só sobreviveram o piloto, o teste da mensagem pela Wallet e a máquina de conteúdo."},
+    {"crux": "Quanto tempo de grátis?", "story": "Hormozi venceu: 30 dias do primeiro selo, teto de 14 dias, redação final do Lucas."}
+  ],
+  "amendments": [
+    {"seat": "Buffett", "amendment": "Runway como portão duro e teto de caixa para kit e implantador.", "adopted": true, "reason": "Três assentos já condicionavam o sim ao caixa."},
+    {"seat": "Martell", "amendment": "Nome único para a implantação até 11/12.", "adopted": true, "reason": "Delegar sem dono deixa a decisão aberta."},
+    {"seat": "Wickman", "amendment": "Delivery e segunda marca para a Issues List até 10 implantações seguidas em 72 h.", "adopted": true, "reason": "Quatro pessoas e uma só Rock."},
+    {"seat": "Sara", "amendment": "Teste do display como portão do Gustavo.", "adopted": false, "reason": "Amostra de 4 lojas e 14 dias é pequena demais."},
+    {"seat": "Graham", "amendment": "Tirar o Gustavo do rascunho.", "adopted": false, "reason": "Quatro assentos pediam o piloto, agora amarrado a portões."},
+    {"seat": "Hormozi", "amendment": "6 pagantes até 31/12.", "adopted": false, "reason": "Fim de ano e ligações ainda não feitas; vira sinal antecipado em 18/12."}
+  ],
+  "cheapest_test": "14 dias de display em 4 lojas (2 com frase no caixa, 2 de controle) mais 10 conversas com clientes que não voltaram.",
+  "revisit": "31/01 e 31/03 com pagantes, dias até o primeiro uso, retorno e fila queued.",
+  "override_note": ""
+}

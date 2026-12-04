@@ -1,0 +1,24 @@
+{
+  "title": "IndiqAI 2027: qual plano executar",
+  "decision": "Escolher a versão do plano de 2027 da IndiqAI para o primeiro semestre: o plano completo do memo, um plano focado em retenção e cobrança, ou manter a operação de 2026.",
+  "mode": "full",
+  "options": [
+    { "id": "A", "label": "Plano do memo completo" },
+    { "id": "B", "label": "Foco em retenção, cobrança e 72h" },
+    { "id": "C", "label": "Manter a operação de 2026" }
+  ],
+  "weights": {
+    "hormozi": { "weight": 3, "reason": "Planos, preço, oferta e fechamento são o centro do memo" },
+    "graham": { "weight": 3, "reason": "Só 23% voltam e o uso das contas antigas caiu: demanda real" },
+    "buffett": { "weight": 2, "reason": "Só 2 pagantes em 20 empresas e kit grátis: caixa e risco" },
+    "wickman": { "weight": 2, "reason": "Implantação de 24 dias e fila de mensagens travada: operação" },
+    "bezos": { "weight": 2, "reason": "Wallet obrigatória e segunda marca são decisões difíceis de desfazer" },
+    "garyvee": { "weight": 2, "reason": "100 abordagens por dia e Direct respondem 14%: atenção e canal" },
+    "martell": { "weight": 2, "reason": "O Lucas vende, implanta e estuda: tempo do fundador" },
+    "naval": { "weight": 2, "reason": "Canal próprio na Wallet, revenda e segunda marca: alavancagem" },
+    "blakely": { "weight": 2, "reason": "O cliente final precisa gostar a ponto de voltar e indicar" }
+  },
+  "seats": ["bezos", "graham", "hormozi", "garyvee", "martell", "wickman", "buffett", "naval", "blakely"],
+  "brief": "Cartão fidelidade digital na Wallet para alimentação no Nordeste: 20 empresas, 2 pagantes confirmadas, 23% de retorno do cliente final, implantação de 24 dias. O memo de 2027 propõe mensagens pela Wallet, planos Plus e Pro, delivery, segunda marca e revenda.",
+  "assumptions": ["Caixa, runway e receita de novembro sem fonte (assumed: bootstrapped)", "Limites de envio da Apple e do Google ainda não confirmados", "Ticket do Chiquinho: R$ 25 ou R$ 35 a 38, não reconciliado"]
+}

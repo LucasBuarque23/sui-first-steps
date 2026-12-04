@@ -1,0 +1,27 @@
+{
+  "cruxes": [
+    {
+      "question": "Qual é o caixa e o runway? Isso muda o plano inteiro",
+      "sides": [
+        { "position": "Runway curto: cobrar já, pausar o resto", "seats": ["Bezos", "Wickman", "Hormozi"] },
+        { "position": "Runway longo: abrir testes pequenos", "seats": ["Buffett", "Naval"] }
+      ]
+    },
+    {
+      "question": "Cobrar as 12 lojas agora ou fixar 72 h primeiro?",
+      "sides": [
+        { "position": "Ligar e pedir pagamento esta semana", "seats": ["Hormozi", "Buffett", "Graham", "Bezos", "Naval"] },
+        { "position": "Dono da implantação e 72 h antes", "seats": ["Wickman", "Martell", "Sara"] }
+      ]
+    },
+    {
+      "question": "Revenda do Gustavo e delivery entram em 2027?",
+      "sides": [
+        { "position": "Piloto pequeno já, com corte", "seats": ["Naval", "Bezos", "Gary V"] },
+        { "position": "Esperam 72 h e 12 pagantes", "seats": ["Graham", "Hormozi", "Wickman", "Sara", "Martell", "Buffett"] }
+      ]
+    }
+  ],
+  "unanimous": true,
+  "note": "Os 9 assentos escolheram B. O Chair pede que Gary V, Naval e Bezos argumentem a melhor versão de A no máximo de força."
+}

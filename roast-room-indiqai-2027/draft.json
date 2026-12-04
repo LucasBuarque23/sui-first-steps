@@ -1,0 +1,19 @@
+{
+  "option": "B",
+  "label": "GO",
+  "recommendation": "Opção B refinada: cobrar já as lojas que usam, nomear um dono da implantação em 72 h e abrir só três testes pequenos com data de corte (Gustavo, delivery, segunda marca). Wallet obrigatória e Pro de R$ 199,90 ficam de fora por enquanto.",
+  "conditions": [
+    "Runway em meses informado até 11/12; abaixo de 4 meses, cobrar tudo e pausar os testes",
+    "Dono da implantação e checklist de 1 página até 18/12",
+    "6 pagantes confirmados até 31/01 e 12 até 31/03",
+    "Fila de mensagens com 0 queued por 4 semanas antes de mensagem Pro ou revenda"
+  ],
+  "next_steps": [
+    "11/12: runway, receita de novembro, custo do kit e dono da implantação",
+    "18/12: resultado das 10 ligações de cobrança com o motivo de cada não",
+    "15/01: dono de conteúdo e 3 vídeos de balcão",
+    "31/01: 6 pagantes, implantação em 3 dias"
+  ],
+  "cheapest_test": "As ligações de cobrança para as 10 lojas que usam e não pagam.",
+  "kill_criteria": "Menos de 5 pagantes das 12 até 31/01, ou runway abaixo de 4 meses sem caixa à vista: pausar testes e prospecção nova."
+}
